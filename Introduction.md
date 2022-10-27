@@ -1,6 +1,3 @@
-# Introduction
-
-
 >&nbsp;&nbsp;&nbsp;&nbsp;This research project is about protecting production networks from a malware infection induced by the use of USB media to transfer potentially malicious files.  
 
 
