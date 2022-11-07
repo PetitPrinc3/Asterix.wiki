@@ -61,11 +61,11 @@
 - [3.4 Discussion](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview#34-Discussion)
 - [3.5 Future work](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview#35-Future-work)
 
-**Conclusion**
+**[Conclusion](https://github.com/G4vr0ch3/Asterix/wiki/Conclusion)**
 
-**Reference**
+**[Reference](https://github.com/G4vr0ch3/Asterix/wiki/Bibliography)**
 
-**List of acronyms**
+**[List of acronyms](https://github.com/G4vr0ch3/Asterix/wiki/Acronyms)**
 
 ## Analysis Center
 - [Configuration Example](https://github.com/G4vr0ch3/Asterix/wiki/Analysis-Center)
