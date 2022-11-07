@@ -1,0 +1,1 @@
+[<< Previous: Introduction](https://github.com/G4vr0ch3/Asterix/wiki/Introduction) | [Next: 2. Implementation >>](https://github.com/G4vr0ch3/Asterix/wiki/2.-Implementation)
