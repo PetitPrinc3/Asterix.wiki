@@ -54,12 +54,12 @@
     - [2.5.4.3 Imposing software limitations](https://github.com/G4vr0ch3/Asterix/wiki/2.-Implementation#2543-Imposing-software-limitations)
   
 
-**3. Overview**
-- 3.1 Actual system overview
-- 3.2 Solution compliance
-- 3.3 Benchmarking the process
-- 3.4 Discussion
-- 3.5 Future work
+**[3. Overview](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview)**
+- [3.1 Actual system overview](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview#31-Actual-system-overview)
+- [3.2 Solution compliance](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview#32-Solution-compliance)
+- [3.3 Benchmarking the process](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview#33-Benchmarking-the-process)
+- [3.4 Discussion](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview#34-Discussion)
+- [3.5 Future work](https://github.com/G4vr0ch3/Asterix/wiki/3.-Overview#35-Future-work)
 
 **Conclusion**
 
